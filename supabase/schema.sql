@@ -1,0 +1,4 @@
+-- NAVA – Supabase / PostgreSQL schema
+-- (updated for v1.1.0: customer_type, username, installment contracts/installments, invites, activity log, transaction fields)
+-- Run this whole file in Supabase → SQL Editor (once, on a new project).
+-- Full schema is in the app repo under supabase/schema.sql.
