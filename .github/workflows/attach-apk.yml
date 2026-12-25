@@ -8,10 +8,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Download APK
-        run: curl -sSL -o nava-1.0.0-release.apk https://nava-download-p8d1o3-preview.freebuff.site/nava-1.0.0-release.apk
+        run: curl -sSL -o nava-1.1.0-release.apk https://nava-download-p8d1o3-preview.freebuff.site/nava-1.1.0-release.apk
       - name: Check checksum
-        run: sha256sum nava-1.0.0-release.apk
+        run: sha256sum nava-1.1.0-release.apk
       - name: Upload asset to release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh release upload v1.0.0 nava-1.0.0-release.apk --clobber --repo ${{ github.repository }}
+        run: gh release upload v1.1.0 nava-1.1.0-release.apk --clobber --repo ${{ github.repository }}
